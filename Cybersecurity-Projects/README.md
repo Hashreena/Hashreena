@@ -2,6 +2,15 @@
 
 [Portfolio](https://github.com/Hashreena) · [CTF notes](../CTF-Writeups/README.md)
 
+## Project reports
+
+| Report | What the lab demonstrates |
+| --- | --- |
+| [Log Monitoring & Brute-Force Detection System](Log-Monitoring.pdf) · 28 pages | A Python monitor reads sample SSH logs, counts failed attempts by IP address and sends a Discord alert when five failures occur within two minutes. |
+| [Password Hasher with SHA-256, Salt & Strength Checker](Password-Hasher.pdf) · 7 pages | A Python exercise showing how a salt changes the hash output and how a separate strength check evaluates a sample password. |
+
+The password lab illustrates hashing concepts. For production password storage, use a dedicated password hashing algorithm such as Argon2id instead of plain salted SHA-256.
+
 ## Application security
 
 | Project | Focus |
@@ -10,14 +19,3 @@
 | [Student portal](https://github.com/Hashreena/student-portal-semgrep-lab) | Static analysis with Semgrep |
 | [Courier management system](https://github.com/Hashreena/courier-management-system-security) | Application security in a courier management system |
 
-## Lab notebook
-
-These are the questions I use to connect each lab to IT audit and technology risk.
-
-| Lab | Control question | Evidence to review |
-| --- | --- | --- |
-| Log monitoring and brute-force detection | Can a reviewer trace an alert back to the original events? | Timestamps, authentication logs and alert records |
-| Network segmentation and honeypot monitoring | Are network boundaries enforced and monitored? | Access rules and connection logs |
-| Secure email server | How is transport security verified? | Postfix and Dovecot settings, certificate details and test results |
-| Password hashing and strength checker | How does the exercise distinguish password strength from storage protection? | Test cases and design notes |
-| AutoRecon | How is the scope of an authorised assessment documented? | Approved scope and asset inventory |

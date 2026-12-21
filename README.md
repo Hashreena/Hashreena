@@ -10,7 +10,7 @@ I'm interested in the question that connects security testing with IT audit: wha
 
 | Explore | What you'll find |
 | --- | --- |
-| [Cybersecurity projects](https://github.com/Hashreena/Hashreena/tree/main/Cybersecurity-Projects) | Application security projects and five lab topics mapped to audit questions |
+| [Cybersecurity projects](https://github.com/Hashreena/Hashreena/tree/main/Cybersecurity-Projects) | Two PDF reports on SSH log monitoring and password hashing, plus application security repositories |
 | [CTF case notes](https://github.com/Hashreena/Hashreena/tree/main/CTF-Writeups) | Two short reviews of forensic evidence from HackNYX and NEXSEC |
 | [AutoRed](https://github.com/Hashreena/AutoRed) | My final-year desktop project for organising security assessment results |
 
