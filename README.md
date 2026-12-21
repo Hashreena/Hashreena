@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hashreena Kaur
 
-<!--
-**Hashreena/Hashreena** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity graduate · IT audit · Technology risk · Malaysia**
 
-Here are some ideas to get you started:
+I studied Computer Science (Cyber Security) at Asia Pacific University. During my Red Team internship at Firmus, I helped assess web applications, APIs and internal networks, document findings and retest fixes. At FileSig Technologies, I supported log reviews and documented internal processes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in the question that connects security testing with IT audit: what evidence shows that a control works?
+
+## Selected work
+
+| Explore | What you'll find |
+| --- | --- |
+| [Cybersecurity projects](https://github.com/Hashreena/Hashreena/tree/main/Cybersecurity-Projects) | Application security projects and five lab topics mapped to audit questions |
+| [CTF case notes](https://github.com/Hashreena/Hashreena/tree/main/CTF-Writeups) | Two short reviews of forensic evidence from HackNYX and NEXSEC |
+| [AutoRed](https://github.com/Hashreena/AutoRed) | My final-year desktop project for organising security assessment results |
+
+## Competitions and community
+
+| Competition | Team result |
+| --- | --- |
+| Girls in CTF 2026 | 3rd |
+| OWASP CTF 2026 | 4th |
+| HackNYX 2026 | 4th |
+| NEXSEC 2026 | Top 10 in qualifiers |
+| IGOH 2025 | 15th in finals |
+
+As Vice Secretary and later Secretary of APU FSEC-SS, I helped organise the International Battle of Hackers in 2025 and 2026.
+
+**Certifications** · ISC2 Certified in Cybersecurity (CC) · INE eJPT
