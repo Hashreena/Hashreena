@@ -6,6 +6,8 @@ These short reviews draw on team competition notes. They focus on how to evaluat
 
 ## HackNYX · After Hours
 
+[View the disk analysis excerpt (PDF)](HackNYX/After-Hours.pdf)
+
 **Question**  
 How much confidence should an analyst place in a string recovered from a disk image?
 
@@ -16,6 +18,8 @@ The initial search returned several strings that resembled answers. The team not
 A string alone gives little context. A filesystem record connects text to a file, and the rotation entries in the authentication log provide a way to check the order of events. A report should distinguish a candidate finding from a corroborated one.
 
 ## NEXSEC · n8n
+
+[View the memory analysis excerpt (PDF)](NEXSEC/n8n.pdf)
 
 **Question**  
 What can repeated login requests and a listening port tell us about an incident?
